@@ -4,7 +4,7 @@
 
 **Privacy contact** · [clawpainting.support@gmail.com](mailto:clawpainting.support@gmail.com)
 
-**Effective date** · The date CLAW 0.0.16 first becomes publicly available.
+**Effective date** · The date CLAW 0.1.0 first becomes publicly available.
 
 If the official website starts processing personal data before that date, this policy applies to that processing from the day it begins.
 
@@ -14,7 +14,7 @@ This policy covers the CLAW Windows application and Launcher, the official CLAW 
 
 ## Desktop application and Launcher
 
-CLAW works offline without an account. Painting, saving, opening projects, and using the Launcher do not transmit artwork, diagnostics, or crash reports to the CLAW developer. Online updates are disabled in this beta. When you choose an official website or release notes link in CLAW, it opens in your default browser. Your browser, operating system, and software from other providers are governed by their own privacy settings and policies.
+CLAW works offline without an account. It keeps artwork, usage data, diagnostics and crash reports on your device. The Launcher’s Get CLAW Setup button opens the official release page in your default browser. You choose whether to download and run Setup. Your browser, operating system and software from other providers have their own privacy settings and policies.
 
 CLAW stores settings, recent project paths, working data and Recovery copies on your computer. Projects can contain embedded Reference images and recording settings. User-imported brush data is stored locally. If you use the Recording feature, temporary recording data and exported files are processed on your computer. Optional MP4 export uses a separately installed FFmpeg executable and passes recording frames to it on your computer. Projects, exports and images you choose to open may also be stored at paths you select. CLAW may save Recovery data until you restore, discard, or otherwise manage it. Uninstalling preserves your artwork and local CLAW data.
 
@@ -22,7 +22,13 @@ You can start CLAW with optional local diagnostics. They can include CLAW and Wi
 
 ## Website and browser storage
 
-The official site uses Cloudflare Pages. When you open a page or request an asset, Cloudflare can receive your IP address, request time and URL, and HTTP headers such as browser details or referrer. Cloudflare uses request data to deliver the site and can use it for service security and troubleshooting. Cloudflare Web Analytics is disabled for this project. CLAW serves its images and fonts from its own origin. Its site code sets no cookies and includes no analytics or tracking scripts. Cloudflare may perform browser and request security checks at its network edge. [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/) · [Cloudflare Pages platform notes](https://developers.cloudflare.com/pages/platform/known-issues/)
+The official site uses Cloudflare Pages. When you open a page or request a file, Cloudflare can receive your IP address, the request time and URL, and HTTP headers such as browser details or referrer. It processes requests to deliver the site, detect abuse and troubleshoot service problems. Cloudflare may use essential browser or request security checks at its network edge. The site serves its images and fonts locally. [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/) · [Cloudflare Pages platform notes](https://developers.cloudflare.com/pages/platform/known-issues/)
+
+## Optional website analytics
+
+If you select **Allow analytics** in **Analytics settings**, the official website loads Cloudflare Web Analytics to measure page visits and loading performance. Cloudflare receives the measurements and request data. Reports can include page path, referring site, country, device category, browser and operating system. Cloudflare Web Analytics uses no analytics cookies or browser fingerprinting. CLAW uses its reports to understand site usage and improve performance. Analytics apply only to the website, and all pages and downloads remain available without consent. [Cloudflare Web Analytics collection](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/) · [Reporting dimensions](https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/)
+
+The site stores your choice in this tab’s session storage. To refuse or withdraw consent, choose **Decline analytics** in **Analytics settings** at the bottom of the page. Withdrawal stops future collection in that tab and leaves prior lawful processing unaffected. Cloudflare states that it retains unsampled measurements for seven days and makes analytics reports available for the previous six months. [Cloudflare Web Analytics FAQ](https://developers.cloudflare.com/web-analytics/faq/)
 
 When a public installer becomes available and you follow its download link, your browser connects to GitHub and its asset delivery service. GitHub can receive request, browser and IP data and, if you are signed in, information associated with your GitHub account. GitHub describes its own collection and use in its privacy statement. CLAW’s desktop app receives no download report. [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
@@ -32,7 +38,7 @@ Jan Trněný is the sole user of the personal Gmail account that receives email 
 
 ## Legal bases, providers and international transfers
 
-For personal data the CLAW developer controls, Article 6(1)(f) GDPR applies where processing is necessary for legitimate interests in making the website available, preventing abuse, investigating vulnerabilities, and handling legal correspondence. Article 6(1)(c) applies where processing is necessary to fulfil a legal obligation, such as responding to a GDPR rights request.
+For personal data the CLAW developer controls, Article 6(1)(f) GDPR applies where processing is necessary for legitimate interests in delivering and securing the website, answering correspondence and investigating vulnerabilities. Article 6(1)(c) applies where processing is necessary to fulfil a legal obligation, such as responding to a GDPR rights request. Optional web analytics rely on your consent under Article 6(1)(a) where they involve personal data.
 
 Cloudflare and Google can process data outside the European Economic Area. Cloudflare’s customer Data Processing Addendum describes safeguards for covered Cloudflare processing, including EU Standard Contractual Clauses for restricted transfers. Google describes its international transfer safeguards in its privacy frameworks. GitHub describes transfers for its own services in its privacy statement. For information about safeguards for transfers on behalf of CLAW or to request a copy, use the privacy contact above. [Cloudflare Data Processing Addendum](https://www.cloudflare.com/cloudflare-customer-dpa/) · [Google Privacy Frameworks](https://policies.google.com/privacy/frameworks?hl=en)
 
@@ -42,7 +48,7 @@ The developer keeps legal, privacy and private security correspondence for as lo
 
 ## Your rights
 
-Use the privacy contact above to request access, correction, erasure, restriction or portability, or to object to processing, where those rights apply. If processing relies on consent, you can withdraw it at any time. You can complain to the Czech Office for Personal Data Protection or another competent supervisory authority. [Czech Office for Personal Data Protection](https://uoou.gov.cz/en)
+Use the privacy contact above to request access, correction, erasure, restriction or portability, where those rights apply. You may object to processing based on legitimate interests for reasons relating to your particular situation under Article 21 GDPR. You can complain to the Czech Office for Personal Data Protection or another competent supervisory authority. The developer makes no decisions about you using automated processing. [Czech Office for Personal Data Protection](https://uoou.gov.cz/en)
 
 ## Security and changes
 

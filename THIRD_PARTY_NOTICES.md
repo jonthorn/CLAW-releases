@@ -1,12 +1,14 @@
 # CLAW Third-Party Notices
 
-CLAW 0.0.16 · Windows 11 x64 and website
+CLAW 0.1.0 · Windows 11 x64 and website
 
 ## Windows application
 
 These entries identify the normal Windows Cargo graph used to build CLAW. Windows production graph entries are included here conservatively because link-time optimization can discard unused code. Build-time macros run during compilation and can contribute generated code. Their executables are outside the installer payload. Copyright statements and license language appear in the accompanying `THIRD_PARTY_LICENSES.txt`. The IDs below connect each package to those texts.
 
-The applicable terms include retention of copyright and license notices. Where a component offers alternatives, its original alternatives are shown. For combined terms, all applicable notices are included. The Windows runtime calls operating system facilities including Windows Imaging Component and DirectX. The Launcher uses the Windows .NET Framework 4.8 runtime. The installer carries no Windows redistributable, graphics driver, Vulkan loader, RenderDoc executable, or separate shader compiler DLL.
+The applicable terms include retention of copyright and license notices. Where a component offers alternatives, its original alternatives are shown. For combined terms, all applicable notices are included. The Windows application links the MSVC C runtime statically and calls Windows facilities including Windows Imaging Component and DirectX. The Launcher uses .NET Framework 4.8 or later. The graphics driver supplies the Vulkan loader.
+
+Microsoft DirectX Shader Compiler · The Windows installer carries Microsoft's x64 DXC 1.8.2505.1 release, file version 1.8.2505.32. Setup installs the upstream LLVM, MIT and Microsoft license texts under Legal/DXC. The compiler uses Windows UCRT components. [Microsoft DXC release](https://github.com/microsoft/DirectXShaderCompiler/releases/tag/v1.8.2505.1)
 
 Optional MP4 export uses FFmpeg with libx264 supplied separately by the user. CLAW does not bundle FFmpeg or x264. License terms depend on the external build. [FFmpeg licensing](https://ffmpeg.org/legal.html)
 
@@ -115,3 +117,49 @@ The website uses Open Access reproductions from The Metropolitan Museum of Art u
 - `winit 0.30.13` · Apache-2.0 · Windows production graph · The winit contributors, Pierre Krieger · R021 LICENSE
 - `zerocopy 0.8.63` · BSD-2-Clause OR Apache-2.0 OR MIT · Windows production graph · R060 LICENSE-APACHE, R061 LICENSE-BSD, R062 LICENSE-MIT
 - `zerocopy-derive 0.8.63` · BSD-2-Clause OR Apache-2.0 OR MIT · Build-time macro · R060 LICENSE-APACHE, R061 LICENSE-BSD, R062 LICENSE-MIT
+
+## Light Lab articulated figures
+
+The two articulated body meshes use MakeHuman core assets dedicated to the public domain under CC0 1.0 Universal. The core mesh, rig and weights credit Data Collection AB, Joel Palmius and Jonas Hauquier. The adult shape targets also credit Manuel Bastioni. [License at the source revision](https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.md) · [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/)
+
+## Additional Windows build and runtime notices
+
+- `autocfg 1.5.1` · Apache-2.0 OR MIT · Build-time configuration · Josh Stone · W001 LICENSE-APACHE, W002 LICENSE-MIT
+- `cfg_aliases 0.2.2` · MIT · Build-time configuration · Katharos Technology · W003 LICENSE, W004 NOTICES.md (including the upstream Tectonic macro credit and license)
+- `memchr 2.8.3` · Unlicense OR MIT · Windows production graph · Andrew Gallant · W005 LICENSE-MIT, W006 UNLICENSE
+
+## Light Lab Studio dependencies
+
+These locked packages are part of the Windows production build graph, including the listed build-time macros. Their upstream MIT notices appear in the Light Lab Studio section of the accompanying license file.
+
+| Package | Version | Upstream license options |
+| --- | --- | --- |
+| base64 | 0.22.1 | MIT OR Apache-2.0 |
+| byteorder | 1.5.0 | Unlicense OR MIT |
+| glam | 0.30.10 | MIT OR Apache-2.0 |
+| gltf | 1.4.1 | MIT OR Apache-2.0 |
+| gltf-derive | 1.4.1 | MIT OR Apache-2.0 |
+| gltf-json | 1.4.1 | MIT OR Apache-2.0 |
+| inflections | 1.1.1 | MIT |
+| itoa | 1.0.19 | MIT OR Apache-2.0 |
+| lazy_static | 1.5.1 | MIT OR Apache-2.0 |
+| serde_json | 1.0.154 | MIT OR Apache-2.0 |
+| tobj | 4.0.5 | MIT |
+| zmij | 1.0.23 | MIT |
+| serde | 1.0.229 | MIT OR Apache-2.0 |
+| serde_core | 1.0.229 | MIT OR Apache-2.0 |
+| serde_derive | 1.0.229 | MIT OR Apache-2.0 |
+
+## Light Lab skull, extremity and mannequin studies
+
+Blender Studio’s Human Base Meshes v1.4.1 supplies these CC0 1.0 studies. Artists credited in the source are Dan Ulrich, Paul Kotelevets, Tonatiuh de San Julián and Julien Kaspar. [Blender asset catalog](https://www.blender.org/download/demo-files/#assets)
+
+The same Blender bundle supplies the two built-in head studies. The realistic sculpting head credits Dan Ulrich. The planar head credits Paul Kotelevets (1D_Inc). The website’s perspective demonstration uses the realistic head. [Blender Human Base Meshes asset catalog](https://www.blender.org/download/demo-files/#assets)
+
+## Website artwork
+
+The website shows public-domain Open Access images from The Metropolitan Museum of Art under CC0 1.0. Its credits name the works, artists and accession numbers. CLAW crops and resizes these reproductions for display. [The Met Open Access policy](https://www.metmuseum.org/policies/image-resources) · [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/)
+
+- Georges Seurat, *Embroidery; The Artist’s Mother*, 55.21.1. [The Met catalogue](https://www.metmuseum.org/art/collection/search/334652)
+- Rembrandt van Rijn, *Self-Portrait in a Flat Cap and Embroidered Dress*, 41.1.57. [The Met catalogue](https://www.metmuseum.org/art/collection/search/391677)
+- Caravaggio, *The Denial of Saint Peter*, 1997.167. [The Met catalogue](https://www.metmuseum.org/art/collection/search/437986)
